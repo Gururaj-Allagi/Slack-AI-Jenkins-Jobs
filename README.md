@@ -31,7 +31,7 @@ Infrastructure Constraints & Deployment Strategy (CRITICAL)
 
 **Bots 2 & 3 Deployment:** Must be deployed and run independently in ALL any numbers of cloud environments to manage jobs local to those environments.
 
-**S3 Access:** The S3 bucket must be accessible (Read/Write/Delete) by the primary cloud (Bot 1) and all 16 peripheral clouds (Bots 2 & 3).
+**S3 Access:** The S3 bucket must be accessible (Read/Write/Delete) by the primary cloud (Bot 1) and all peripheral clouds (Bots 2 & 3).
 
 <img width="1265" height="788" alt="image" src="https://github.com/user-attachments/assets/f357f587-ef9a-48c8-bb35-a5b5627e46cf" />
 
@@ -45,7 +45,5 @@ Job flow - Confirmation: User clicks "Confirm" -> A JSON file appears in the des
 Execution Latency: Within ~1 minute of confirmation, Bot 2 in the correct cloud environment picks up the file, triggers the job, posts the link to Slack, and deletes the S3 file.
 
 Reporting Latency: Within ~1 minute of the target job finishing, Bot 3 posts the final Pass/Fail status and Allure report link to Slack.
-
-Multi-Cloud Verification: The entire flow is tested and verified to work correctly when triggering a job intended for Cloud environment #1 AND Cloud environment #16.
 
 
