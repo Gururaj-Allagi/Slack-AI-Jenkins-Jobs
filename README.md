@@ -33,6 +33,7 @@ Infrastructure Constraints & Deployment Strategy (CRITICAL)
 
 **S3 Access:** The S3 bucket must be accessible (Read/Write/Delete) by the primary cloud (Bot 1) and all 16 peripheral clouds (Bots 2 & 3).
 
+<img width="1265" height="788" alt="image" src="https://github.com/user-attachments/assets/f357f587-ef9a-48c8-bb35-a5b5627e46cf" />
 
 # Acceptance Criteria (DoD)
 Generic Chat: Sending a non-Jenkins related question to the bot results in a standard AI-generated response in Slack.
